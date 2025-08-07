@@ -1,1 +1,17 @@
 apply plugin: 'java'
+
+version = 0.1
+
+jar {
+    manifest {
+        attributes 'Main-Class': 'com.pomelo.gradlestudy.ToDoApp'
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation("org.apache.commons:commons-lang3:3.18.0")
+}
