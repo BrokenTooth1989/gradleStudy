@@ -1,0 +1,35 @@
+task helloWorld {
+    doLast {
+        println 'Hello World'
+    }
+}
+
+// gardle7 不支持了
+// task helloWorld2 << {
+//     println 'Hello World2'
+// }
+
+task startSession {
+    println "startSession init"
+    doLast {
+        chant()
+    }
+}
+
+def chant() {
+    ant.echo(message: 'Repeat after me...')
+}
+
+3.times {
+    task "yayGradle$it" {
+        println "Yay Gradle $it init"
+        doLast {
+            println "Yay Gradle $it"
+        }
+    }
+}
+
+yayGradle0.dependsOn startSession
+yayGradle2.dependsOn yayGradle0, yayGradle1
+
+task groupTherapy(dependsOn: yayGradle2)
