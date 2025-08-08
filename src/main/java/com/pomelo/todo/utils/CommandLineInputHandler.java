@@ -1,8 +1,8 @@
-package com.pomelo.gradlestudy.utils;
+package com.pomelo.todo.utils;
 
-import com.pomelo.gradlestudy.model.ToDoItem;
-import com.pomelo.gradlestudy.repo.InMemoryToDoRepository;
-import com.pomelo.gradlestudy.repo.ToDoRepository;
+import com.pomelo.todo.model.ToDoItem;
+import com.pomelo.todo.repo.InMemoryToDoRepository;
+import com.pomelo.todo.repo.ToDoRepository;
 
 import java.util.Collection;
 

@@ -1,4 +1,4 @@
-package com.pomelo.gradlestudy.model;
+package com.pomelo.todo.model;
 
 public class ToDoItem implements Comparable<ToDoItem> {
     private Long id;

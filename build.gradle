@@ -1,4 +1,8 @@
-apply plugin: 'java'
+plugins {
+    id 'org.gretty' version '3.0.5'
+}
+
+apply plugin: 'war'
 
 version = 0.1
 
@@ -10,8 +14,15 @@ jar {
 
 repositories {
     mavenCentral()
+    gradlePluginPortal()  // 加上 Gradle Plugin Portal 仓库
+}
+
+gretty {
+    servletContainer = 'jetty9' // 使用 Jetty 9 版本
 }
 
 dependencies {
-    implementation("org.apache.commons:commons-lang3:3.18.0")
+    // implementation("org.apache.commons:commons-lang3:3.18.0")
+    compileOnly("javax.servlet:servlet-api:2.5")
+    runtimeOnly("javax.servlet:jstl:1.1.2")
 }

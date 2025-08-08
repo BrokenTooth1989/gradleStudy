@@ -1,6 +1,6 @@
-package com.pomelo.gradlestudy.repo;
+package com.pomelo.todo.repo;
 
-import com.pomelo.gradlestudy.model.ToDoItem;
+import com.pomelo.todo.model.ToDoItem;
 
 import java.util.ArrayList;
 import java.util.Collections;
